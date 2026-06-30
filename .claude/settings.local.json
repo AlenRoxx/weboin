@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(cat /tmp/dev2.log)",
+      "Read(//tmp/**)",
+      "Bash(curl -s http://localhost:3000/ -o /tmp/port3000.html -w \"HTTP_STATUS:%{http_code}\\\\n\")",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 6596)",
+      "Bash(taskkill //F //PID 21444)",
+      "Bash(timeout 30 bash -c 'until curl -sf http://localhost:3000 >/dev/null; do sleep 1; done')"
+    ]
+  }
+}
